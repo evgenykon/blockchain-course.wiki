@@ -1,4 +1,11 @@
-# Blockchain Stack Course
+# Blockchain Course
+
+## Blockchain 'basics'
+
+- [[WTF]] is blockchain?
+
+
+## Blockchain Stack
 
 ![](https://101blockchains.com/wp-content/uploads/2018/08/Blockchain_Technology_Stack.jpg)
 

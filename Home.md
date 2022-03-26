@@ -2,7 +2,7 @@
 
 ![](https://101blockchains.com/wp-content/uploads/2018/08/Blockchain_Technology_Stack.jpg)
 
-- [Decentralized Applications]
+- [[Decentralized Applications]]
 - dApp hosting
 - Programming languages
 - Data Feeds

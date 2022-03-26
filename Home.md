@@ -4,6 +4,7 @@
 
 - [[WTF]] is blockchain? 
 - [[Глоссарий]]
+- [[Алгоритмы консенсуса]]
 
 
 ## Blockchain Stack

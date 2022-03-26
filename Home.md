@@ -3,6 +3,7 @@
 ## Blockchain 'basics' / 'Элементарные' знания о блокчейне
 
 - [[WTF]] is blockchain? 
+- [[Глоссарий]]
 
 
 ## Blockchain Stack

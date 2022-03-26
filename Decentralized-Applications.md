@@ -8,10 +8,8 @@
 
 Ярким примером децентрализованных приложений является игра CryptoKitties, которая на пике своей популярности практически парализовала сеть Ethereum, переключив все её ресурсы на себя и выявив проблемы масштабируемости сети.
 
- — платформа для разработки децентрализованных приложений.
-
 ---
 
-[Blockstack](https://en.wikipedia.org/wiki/Stacks_blockchain)
+[Blockstack](https://en.wikipedia.org/wiki/Stacks_blockchain) - платформа для разработки децентрализованных приложений.
 
-[What is a DApp?](https://www.freecodecamp.org/news/what-is-a-dapp-a-guide-to-ethereum-dapps/)
+[What is a DApp?](https://www.freecodecamp.org/news/what-is-a-dapp-a-guide-to-ethereum-dapps/) - гид по DApp

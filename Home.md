@@ -30,3 +30,7 @@
 - Nodes
 - Tokens
 - Storage
+
+# WEB 3
+![](https://101blockchains.com/wp-content/uploads/2018/08/what_makes_web_3_0_so_unique.png)
+![](https://101blockchains.com/wp-content/uploads/2018/08/From_Centralized_to_Decentralized.png)

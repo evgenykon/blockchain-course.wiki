@@ -1,0 +1,32 @@
+# Blockchain Stack Course
+
+![](https://101blockchains.com/wp-content/uploads/2018/08/Blockchain_Technology_Stack.jpg)
+
+- Decentralized Applications
+- dApp hosting
+- Programming languages
+- Data Feeds
+- Off-chain computing
+- Governance/DAOs
+- State Channels
+- Multisignatures
+- Oracles
+- Wallets
+- Digital Assets
+- Smart Contracts
+- Digital IDs
+- Consensus Algorithms
+- Side Chains
+- Permissioned and permissionless
+- EVMs
+- RLPx
+- Roll Your Own
+- Block Delivery Networks
+- Trusted Execution Environments
+- Peer-to-Peer
+- Mining
+- Network
+- Virtualization
+- Nodes
+- Tokens
+- Storage

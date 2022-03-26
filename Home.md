@@ -1,6 +1,6 @@
 # Blockchain Course
 
-## Blockchain 'basics' / 'Элементарные' знания о блокчейне
+## Blockchain 'basics'
 
 - [[WTF]] is blockchain? 
 - [[Глоссарий]]

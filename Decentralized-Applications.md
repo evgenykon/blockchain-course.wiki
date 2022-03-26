@@ -13,3 +13,5 @@
 [Blockstack](https://en.wikipedia.org/wiki/Stacks_blockchain) - платформа для разработки децентрализованных приложений.
 
 [What is a DApp?](https://www.freecodecamp.org/news/what-is-a-dapp-a-guide-to-ethereum-dapps/) - гид по DApp
+
+[Apps](https://www.stateofthedapps.com/) - коллекция приложений

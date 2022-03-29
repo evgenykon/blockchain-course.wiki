@@ -15,3 +15,5 @@
 [What is a DApp?](https://www.freecodecamp.org/news/what-is-a-dapp-a-guide-to-ethereum-dapps/) - гид по DApp
 
 [Apps](https://www.stateofthedapps.com/) - коллекция приложений
+
+[How to build web app using blockchain](https://medium.com/@crashartifacts/how-to-build-a-web-app-using-blockchain-part-1-e3dab7bbdeb)

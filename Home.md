@@ -39,6 +39,11 @@
 - Nodes
 - Tokens
 - Storage
+- Масштабирование: UASF, подписи Шнорра, микроплатежи, SegWit, Schnorr, Lightning network, MAST, MW UTXO
+- Сайдчейны, драйвчейны; Confidential Transactions/Assets
+- Lightning network
+- Атомарные свопы
+
 
 # WEB 3
 ![](https://101blockchains.com/wp-content/uploads/2018/08/what_makes_web_3_0_so_unique.png)

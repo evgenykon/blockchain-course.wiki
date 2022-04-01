@@ -1,5 +1,5 @@
-[Speedrun Etherium Development](https://speedrunethereum.com/)
-https://github.com/scaffold-eth/scaffold-eth
+- [Speedrun Etherium Development](https://speedrunethereum.com/)
+- [scaffold-eth](https://github.com/scaffold-eth/scaffold-eth)
 
 ## Primitive Data Types
 

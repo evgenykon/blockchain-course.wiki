@@ -1,5 +1,6 @@
 - [Speedrun Etherium Development](https://speedrunethereum.com/)
 - [scaffold-eth](https://github.com/scaffold-eth/scaffold-eth)
+- [scaffold-eth docs](https://docs.scaffoldeth.io/scaffold-eth/)
 - [Solidity Cheatsheet](https://docs.soliditylang.org/en/latest/cheatsheet.html)
 
 ## Primitive Data Types

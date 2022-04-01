@@ -24,7 +24,7 @@
 - Oracles
 - Wallets
 - Digital Assets
-- Smart Contracts
+- [[Smart Contracts]]
 - Digital IDs
 - Consensus Algorithms
 - Side Chains
